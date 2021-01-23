@@ -17,8 +17,28 @@ Here is the Test Strategy for the shaqo doon project
    * 10 March 2021    - version 1 -- go live
 
 > Exit Criteria
-   
+   * all critical bugs are fixed and retested
+   * all test cases are run
+   * 10% of bugs with lower severity are fixed
+   * deliverables like : Test Report and Test Execution Report are done and shared with the team
+   * all BOT's commands are working properly
+   * UI is tested on at least 3 browsers
+   * API is working properly under a specific load presented in Non-Functional Requirements document 
    
 > Definition of DONE 
+   * the code is pushed to git repository
+   * the code is pushed to BETA environment
+   * testers have validated the functionality within the story
+
+
 > Environments
+  * BETA
+      * URL: http://zimbor.go.ro/
+  * LIVE
+      * URL: https://shaqodoon.ro/
+   
+      *API URL: https://api.shaqodoon.ro/
+      *UI: https://shaqodoon.ro/
+      *BOT: ...
+
 > Deliverables
