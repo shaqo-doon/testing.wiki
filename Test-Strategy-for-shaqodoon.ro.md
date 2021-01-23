@@ -45,3 +45,8 @@ Here is the Test Strategy for the shaqo doon project
       * BOT:https://cutt.ly/ZjXsuHY
 
 > Deliverables
+  * Test Strategy
+  * Test Plan
+  * Test Report
+  * Bug report
+
