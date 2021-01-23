@@ -13,7 +13,12 @@ Here is the Test Strategy for the shaqo doon project
    * github - we use github as Bug Tracking tool -- issues section, to track all the bugs and enhancement requests during the development process
 
 > Milestones
+   * 10 February 2021 - MVP -- go live
+   * 10 March 2021    - version 1 -- go live
+
 > Exit Criteria
+   
+   
 > Definition of DONE 
 > Environments
 > Deliverables
