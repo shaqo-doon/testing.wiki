@@ -39,6 +39,6 @@ Here is the Test Strategy for the shaqo doon project
    
       *API URL: https://api.shaqodoon.ro/
       *UI: https://shaqodoon.ro/
-      *BOT: ...
+      *BOT:https://cutt.ly/ZjXsuHY
 
 > Deliverables
