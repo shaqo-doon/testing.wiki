@@ -10,7 +10,10 @@ Here is the Test Strategy for the shaqo doon project
 
 > Tools
    * TestLink - we use TestLink for Test Management tool; here we will create Test Cases and Test Plan and we will generate Test Report
+   - http://zimbor.go.ro:81/testlink/login.php
+
    * github - we use github as Bug Tracking tool -- issues section, to track all the bugs and enhancement requests during the development process
+   - https://github.com/sebiboga/testing/issues
 
 > Milestones
    * 10 February 2021 - MVP -- go live
